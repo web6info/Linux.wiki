@@ -1,4 +1,4 @@
 Digitare i seguenti programmi in sequenza:
 ```
-# useradd pippo
+# useradd pippo -m -s /bin/bash
 # passwd pippo
