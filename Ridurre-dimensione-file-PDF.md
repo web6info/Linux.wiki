@@ -1,0 +1,1 @@
+[Rlferimento](http://jorge.fbarr.net/2012/11/29/reducing-pdf-file-size-in-linux/)
